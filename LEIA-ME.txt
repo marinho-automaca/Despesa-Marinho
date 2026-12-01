@@ -1,0 +1,31 @@
+MARINHO – GESTÃO CONTÁBIL INTELIGENTE · VERSÃO DESKTOP (Windows)
+==================================================================
+
+INSTALAR (uma vez)
+1. Copie esta pasta inteira para um lugar fixo, por exemplo C:\Marinho\GestaoContabil
+   (não deixe em Downloads: se a pasta mudar de lugar, o atalho para de funcionar).
+2. Dê dois cliques em "INSTALAR - criar atalho na Area de Trabalho.bat".
+3. Abra sempre pelo atalho "Marinho Gestao Contabil" da Área de Trabalho.
+4. No primeiro uso: Configurações → Usuários → crie o seu usuário (vira Administrador).
+   A partir daí o sistema pede login ao abrir.
+
+ONDE FICAM OS DADOS
+- Pasta "dados" (dentro desta pasta): arquivo banco.json com todas as empresas.
+- Pasta "dados\backups": uma cópia automática por dia (guarda os últimos 60 dias).
+  Em Configurações há o botão "Fazer backup agora" e a lista para restaurar.
+- Recomendado: incluir a pasta "dados" no backup do escritório (OneDrive, Google Drive ou HD externo).
+
+ATUALIZAR
+- Configurações → Sistema → "Instalar atualização (.zip)" → escolha o arquivo de atualização.
+- A versão anterior fica guardada em "versoes" (últimas 5). Os dados não são alterados.
+
+SEGURANÇA
+- O servidor do app só atende este computador (endereço localhost:8787). Ninguém da rede acessa.
+- O login protege o uso do sistema. Mantenha o Windows com senha: quem entra no Windows
+  consegue copiar a pasta "dados".
+
+SE NÃO ABRIR
+- O Windows pode perguntar se permite o PowerShell/script: escolha Permitir/Executar.
+- Se aparecer "não é possível acessar localhost", feche a janela e abra o atalho de novo.
+- Já usava a versão anterior (Conciliação Marinho)? Copie esta pasta por cima da antiga.
+  Na primeira abertura, os dados que estavam no navegador são gravados na pasta "dados".
